@@ -1,0 +1,28 @@
+{
+    "garciaheredia45@gmail.com": {
+        "servicio": "hbo max",
+        "max_perfiles": 5,
+        "perfiles": [
+            {
+                "nombre": "asda",
+                "inicio": "2026-08-28",
+                "caducidad": "2026-09-27"
+            },
+            {
+                "nombre": "asdasdas",
+                "inicio": "2026-08-28",
+                "caducidad": "2026-09-27"
+            },
+            {
+                "nombre": "asdasdsdasd",
+                "inicio": "2026-08-28",
+                "caducidad": "2026-09-27"
+            },
+            {
+                "nombre": "asdasda",
+                "inicio": "2026-08-28",
+                "caducidad": "2026-09-27"
+            }
+        ]
+    }
+}
